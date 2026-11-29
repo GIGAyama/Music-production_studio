@@ -105,6 +105,10 @@
     {
       "canonical": "fonts/ofl.mjs",
       "local": "tools/fonts/ofl.mjs"
+    },
+    {
+      "canonical": "github/dependabot-npm.yml",
+      "local": ".github/dependabot.yml"
     }
   ]
 }
